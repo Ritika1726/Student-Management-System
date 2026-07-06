@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div id="toast"></div>
+<body>
+<div class="container">
+  <h1>🎓 Student Management System</h1>
+  <h3>Total Students: <span id="count">0</span></h3>
+     <div class="dashboard">
+
+    <div class="card">
+        <h3>Total Students</h3>
+        <p id="totalStudents">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Highest Marks</h3>
+        <p id="highestMarks">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Average Marks</h3>
+        <p id="averageMarks">0</p>
+    </div>
+
+</div>
+
+    <input type="text" id="search" placeholder="🔍 Search Student">
+    <button id="downloadBtn">📥 Download Report</button>
+
+    <form id="studentForm">
+    <input type="text" id="name" placeholder="Name" required>
+
+    <input type="email" id="email" placeholder="Email" required>
+
+    <input type="text" id="course" placeholder="Course" required>
+
+    <input type="number" id="marks" placeholder="Marks" required>
+
+    <input type="number" id="attendance" placeholder="Attendance %" required>
+
+    <button type="submit" id="submitBtn">Add Student</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Student ID</th>
+                <th>Email</th>
+                <th>Course</th>
+                <th>Marks</th>
+                <th>Attendance</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentList"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

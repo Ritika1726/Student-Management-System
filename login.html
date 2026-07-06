@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+    git init<div class="circle c3"></div>
+
+
+    <div class="login-container">
+
+        <div class="badge">v1.0</div>
+
+        <div class="logo">🎓</div>
+
+        <h1>Student Management System</h1>
+
+        <p class="subtitle">
+            Secure Student Record Portal
+        </p>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="👤 Enter Username"
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="🔒 Enter Password"
+        >
+
+        <button onclick="login()">
+            🚀 Login
+        </button>
+
+        <div class="footer-text">
+            Developed using HTML • CSS • JavaScript
+        </div>
+
+    </div>
+
+<script>
+
+function login(){
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if(username === "admin" && password === "1234"){
+
+        window.location.href = "index.html";
+
+    }
+    else{
+
+        alert("Invalid Username or Password");
+
+    }
+}
+
+</script>
+
+</body>
+</html>
