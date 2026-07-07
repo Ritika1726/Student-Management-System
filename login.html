@@ -1,72 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Management System - Login</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
 
-    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="login.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
 </head>
-<body>
-    <div class="circle c1"></div>
-    <div class="circle c2"></div>
-    git init<div class="circle c3"></div>
+<body class="login-page">
 
+    <!-- Background Circles -->
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+    <div class="bg-circle circle3"></div>
 
-    <div class="login-container">
+    <div class="container">
 
-        <div class="badge">v1.0</div>
+        <div class="left">
 
-        <div class="logo">🎓</div>
+            <i class="fa-solid fa-user-graduate login-icon"></i>
+            <h1>Student Management System</h1>
+            <p>Manage Students Easily</p>
 
-        <h1>Student Management System</h1>
+        </div>
 
-        <p class="subtitle">
-            Secure Student Record Portal
-        </p>
+        <div class="right">
 
-        <input
-            type="text"
-            id="username"
-            placeholder="👤 Enter Username"
-        >
+            <div class="login-box">
 
-        <input
-            type="password"
-            id="password"
-            placeholder="🔒 Enter Password"
-        >
+                <h2>Welcome Back 👋</h2>
+                <p>Login to continue</p>
 
-        <button onclick="login()">
-            🚀 Login
-        </button>
+                <form onsubmit="login(); return false;">
 
-        <div class="footer-text">
-            Developed using HTML • CSS • JavaScript
+                    <div class="input-box">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" placeholder="Password" id="password" required>
+                        <i class="fa-solid fa-eye" id="eye"></i>
+                    </div>
+
+                    <div class="options">
+                        <label>
+                            <input type="checkbox">
+                            Remember Me
+                        </label>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit">Login</button>
+
+                </form>
+
+            </div>
+
         </div>
 
     </div>
 
-<script>
-
-function login(){
-
-    let username = document.getElementById("username").value;
-    let password = document.getElementById("password").value;
-
-    if(username === "admin" && password === "1234"){
-
-        window.location.href = "index.html";
-
-    }
-    else{
-
-        alert("Invalid Username or Password");
-
-    }
-}
-
-</script>
+    <script src="login.js"></script>
 
 </body>
 </html>

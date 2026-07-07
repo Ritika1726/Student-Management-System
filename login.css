@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.login-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+
+    background:linear-gradient(
+        -45deg,
+        #2563eb,
+        #7c3aed,
+        #06b6d4,
+        #ec4899
+    );
+
+    background-size:400% 400%;
+
+    animation:gradientBG 10s ease infinite;
+}
+
+.login-page .container{
+    width:1100px;
+    height:620px;
+    display:flex;
+    border-radius:25px;
+    overflow:hidden;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter:blur(18px);
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+
+.login-page .left{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    padding:40px;
+}
+
+.login-page .left img{
+    width:320px;
+}
+
+.login-page .left h1{
+    margin-top:20px;
+    font-size:34px;
+}
+
+.login-page .left p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:.9;
+}
+
+.login-page .right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-page .login-box{
+    width:420px;
+    padding:45px;
+    background:rgba(255,255,255,.15);
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+    color:white;
+}
+
+.login-page .login-box h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.login-page .login-box p{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.login-page .input-box{
+    position:relative;
+    margin-bottom:18px;
+}
+
+.login-page .input-box input{
+    width:100%;
+    padding:15px 45px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+}
+
+.login-page .input-box i:first-child{
+    position:absolute;
+    left:15px;
+    top:16px;
+    color:#2563eb;
+}
+
+.login-page #eye{
+    position:absolute;
+    right:15px;
+    top:16px;
+    cursor:pointer;
+    color:#2563eb;
+}
+
+.login-page .options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.login-page .options a{
+    color:white;
+    text-decoration:none;
+}
+
+.login-page button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-page button:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+@media(max-width:900px){
+
+.login-page .container{
+    flex-direction:column;
+    width:95%;
+    height:auto;
+}
+
+.login-page .left{
+    display:none;
+}
+
+.login-page .login-box{
+    width:100%;
+}
+
+}
+.login-icon{
+    font-size:120px;
+    color:white;
+    margin-bottom:20px;
+}
+@keyframes gradientBG{
+
+0%{
+background-position:0% 50%;
+}
+
+25%{
+background-position:50% 100%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+75%{
+background-position:50% 0%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+.login-page .container{
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%,100%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+}
+.circle{
+    position: fixed;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+}
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    position:relative;
+    background:linear-gradient(135deg,#47b7f5,#2b6ef4);
+    font-family:Poppins,sans-serif;
+}
+
+/* Background Circles */
+.bg-circle{
+    position:absolute;
+    border-radius:50%;
+    background: rgba(255, 255, 255, 0.22);
+    z-index:0;
+}
+
+/* Top Left Circle */
+.circle1{
+    width:260px;
+    height:260px;
+    top:-70px;
+    left:-70px;
+}
+
+.circle2{
+    width:170px;
+    height:170px;
+    top:150px;
+    right:130px;
+}
+
+.circle3{
+    width:320px;
+    height:320px;
+    bottom:-100px;
+    right:-80px;
+}
+
+/* Login Card */
+.container{
+    position:relative;
+    z-index:2;
+}
